@@ -20,7 +20,7 @@ from PyQt6.QtWidgets import (
     QDialogButtonBox,
 )
 from PyQt6.QtCore import Qt, QThread, pyqtSignal
-from PyQt6.QtGui import QAction, QDragEnterEvent, QDropEvent
+from PyQt6.QtGui import QAction, QIcon, QDragEnterEvent, QDropEvent
 
 from converter_logic import (
     CONVERSION_TYPES,
@@ -228,6 +228,7 @@ class MainWindow(QMainWindow):
         self.conversion_thread = None
 
         self.init_ui()
+        self.setWindowIcon(QIcon("assests/main_logo.ico"))
         self.check_ffmpeg()
 
     def init_ui(self):

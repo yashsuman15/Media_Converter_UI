@@ -39,3 +39,6 @@ Thumbs.db
 
 # Build output
 MediaConverter.exe
+
+# Assets (keep this folder)
+# assests/
