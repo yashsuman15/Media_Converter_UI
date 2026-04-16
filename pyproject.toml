@@ -1,0 +1,12 @@
+[project]
+name = "media-converter"
+version = "1.0.0"
+description = "A Windows desktop application for batch converting media files using FFmpeg"
+requires-python = ">=3.10"
+dependencies = [
+    "PyQt6>=6.5.0",
+    "PyInstaller>=6.0.0",
+]
+
+[tool.uv]
+dev-dependencies = []
